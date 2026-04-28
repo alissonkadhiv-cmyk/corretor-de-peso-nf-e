@@ -1,0 +1,6 @@
+{
+  "name": "Corretor de Peso NF-e",
+  "description": "Sistema para correção automática de Peso Bruto e Líquido em arquivos XML de Nota Fiscal Eletrônica (NF-e).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
