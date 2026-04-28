@@ -29,7 +29,7 @@ Ferramenta web para **correção automática dos campos de peso** (`<pesoL>` e `
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/corretor-de-peso-nf-e.git
+git clone https://github.com/alissonkadhiv-cmyk/corretor-de-peso-nf-e.git
 cd corretor-de-peso-nf-e
 
 # 2. Instale as dependências
@@ -53,7 +53,7 @@ Os arquivos serão gerados na pasta `dist/`.
 
 O projeto está configurado para deploy automático na Vercel.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/seu-usuario/corretor-de-peso-nf-e)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/alissonkadhiv-cmyk/corretor-de-peso-nf-e)
 
 ## 📂 Estrutura do Projeto
 
